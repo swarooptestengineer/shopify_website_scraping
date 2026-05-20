@@ -1,0 +1,6 @@
+﻿variant_number,variant_id,product_id,title,price,compare_at_price,sku,position,inventory_policy,inventory_quantity,inventory_management,fulfillment_service,weight,weight_unit,requires_shipping,taxable,barcode,grams,image_id,available,option1,option2,option3,created_at,updated_at
+1,44647312064565,7947394187317,Blue / XS,1499.00,,301032450001,1,,,shopify,manual,0.2,kg,True,False,2050031725128,200,,,Blue,XS,,2025-08-14T16:01:50+05:30,2025-08-19T12:34:44+05:30
+2,44647312097333,7947394187317,Blue / S,1499.00,,301032450002,2,,,shopify,manual,0.0,kg,True,False,2050031725135,0,,,Blue,S,,2025-08-14T16:01:50+05:30,2025-08-19T12:34:44+05:30
+3,44647312130101,7947394187317,Blue / M,1499.00,,301032450003,3,,,shopify,manual,0.0,kg,True,False,2050031725142,0,,,Blue,M,,2025-08-14T16:01:50+05:30,2025-08-19T12:34:44+05:30
+4,44647312162869,7947394187317,Blue / L,1499.00,,301032450004,4,,,shopify,manual,0.0,kg,True,False,2050031725159,0,,,Blue,L,,2025-08-14T16:01:50+05:30,2025-08-19T12:34:44+05:30
+5,44647312195637,7947394187317,Blue / XL,1499.00,,301032450005,5,,,shopify,manual,0.0,kg,True,False,2050031725166,0,,,Blue,XL,,2025-08-14T16:01:50+05:30,2025-08-19T12:34:44+05:30
